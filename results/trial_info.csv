@@ -1,0 +1,5 @@
+participant,movement,frames 2D,frames 3D,frames used,duration (s),start in raw file (s),sampling (Hz)
+HK,Overhead,25,25,25,0.48000500000000024,3.740038,49.99947917209194
+HK,Rotational,33,32,32,0.6200189999999992,4.120123,49.99846778889041
+MA,Overhead,27,26,26,0.500005,0.0,49.999500004999945
+MA,Rotational,23,23,23,0.440004,0.0,49.999545458677645
